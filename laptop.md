@@ -1,5 +1,14 @@
-* LG GRAM 14Z90UvG AU74A3
-* ASUS Vivobook S16 S3607AA
+```
+Device name	nikias
+Processor	Intel(R) Core(TM) Ultra X7 358H (1.90 GHz)
+Installed RAM	32.0 GB (31.6 GB usable)
+Graphics card	Intel(R) Arc(TM) B390 GPU (128 MB)
+Storage	155 GB of 954 GB used
+Device ID	437C7C91-CE3D-42F1-AE6C-D751D96DA0CD
+Product ID	00342-21608-83259-AAOEM
+System type	64-bit operating system, x64-based processor
+Pen and touch	No pen or touch input is available for this display
+```
 
 ## Acer
 * Swift Notebook
