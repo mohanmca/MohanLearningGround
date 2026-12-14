@@ -2,6 +2,7 @@
 1. [Table of contents](./TOC.md)
 2. [Quiz](https://indiatruck.in/quiz/programming/index.html)
 3. [LLM Quest](https://programmingtrends.org/llm-quest.html)
+4. [How LLMs work](https://ynarwal.github.io/how-llms-work/index.html)
 
 ## C++
 1. [Limerse Useful math - Interactive](http://www.limerse.com)
