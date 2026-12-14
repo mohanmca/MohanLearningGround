@@ -4,6 +4,7 @@
 3. [LLM Quest](https://programmingtrends.org/llm-quest.html)
 4. [How LLMs work](https://ynarwal.github.io/how-llms-work/index.html)
 5. [LLM Visualization](https://bbycroft.net/llm)
+6. [3D Matrix](https://pytorch.org/blog/inside-the-matrix/)
 
 ## C++
 1. [Limerse Useful math - Interactive](http://www.limerse.com)
