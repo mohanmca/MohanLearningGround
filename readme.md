@@ -5,10 +5,9 @@
 4. [How LLMs work](https://ynarwal.github.io/how-llms-work/index.html)
 5. [LLM Visualization](https://bbycroft.net/llm)
 6. [3D Matrix](https://pytorch.org/blog/inside-the-matrix/)
+7. [Immersive Linear Algebra](https://immersivemath.com/ila/tableofcontents.html?)
 
-## C++
-1. [Limerse Useful math - Interactive](http://www.limerse.com)
-2. [Immersive Linear Algebra](https://immersivemath.com/ila/tableofcontents.html?)
+
 
 ## C++
 * [C++ Manual](https://github.com/mohanmca/MohanLearningGround/blob/master/src/main/md/Tools/cpp/cpp.md)
@@ -17,6 +16,7 @@
 * [CPP - Multithread](https://github.com/mohanmca/MohanLearningGround/blob/master/src/main/md/Tools/cpp/concurrency_in_action.md)
 * [CPP - Ecosystem](https://github.com/mohanmca/MohanLearningGround/blob/master/src/main/md/Tools/cpp/cpp_ecosystem.md)
 * [CPP - Samplecode](https://github.com/mohanmca/MohanLearningGround/blob/master/src/main/md/Tools/cpp/sample_codes.md)
+* [Limerse Useful math - Interactive](http://www.limerse.com)
 
 ## My Math
 * [Unique counting](https://arxiv.org/abs/2301.10191)
