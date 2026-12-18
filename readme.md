@@ -6,6 +6,7 @@
 5. [LLM Visualization](https://bbycroft.net/llm)
 6. [3D Matrix](https://pytorch.org/blog/inside-the-matrix/)
 7. [Immersive Linear Algebra](https://immersivemath.com/ila/tableofcontents.html?)
+8. [Transformer Explainer](https://poloclub.github.io/transformer-explainer/)
 
 
 
