@@ -8,6 +8,7 @@
 7. [Immersive Linear Algebra](https://immersivemath.com/ila/tableofcontents.html?)
 8. [Transformer Explainer](https://poloclub.github.io/transformer-explainer/)
 9. [LLM Handbook](https://www.sabbytech.com/llm/context-engineering/index.html#top)
+10. [Bottom-up LLM handbook](https://www.sabbytech.com/llm/handbook/index.html)
 
 
 
