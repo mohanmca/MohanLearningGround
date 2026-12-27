@@ -26,3 +26,4 @@ Pen and touch	No pen or touch input is available for this display
 * 3 Years Carry-in Local Singapore Warranty
 * The Intel Core Ultra X7 358H is a 16‑core, 25 W mobile processor released on 5 January 2026, featuring 4 P‑cores, 12 E‑cores, up to 4.8 GHz boost,
 * 18 MB L3 cache, LPDDR5X‑9600 support, and integrated Intel Arc B390 graphics.
+* [Arc-b390](https://www.techpowerup.com/gpu-specs/arc-b390.c4381)
