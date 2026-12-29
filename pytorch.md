@@ -17,3 +17,4 @@ python -c "import torch; assert torch.xpu.is_available(), 'XPU unavailable'; d =
 1. [PyTorch in 1 Hour-
 Zachary Huang](https://www.youtube.com/watch?v=r1bquDz5GGA)
 2. [https://learning.oreilly.com/library/view/build-a-large/9781633437166/](https://dl.tehrandata.org/book/Build-a-large-language-models.pdf)
+3. [Introduction to Pytourch](https://sebastianraschka.com/teaching/pytorch-1h/)
