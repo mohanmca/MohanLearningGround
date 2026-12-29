@@ -11,6 +11,8 @@
 10. [Bottom-up LLM handbook](https://www.sabbytech.com/llm/handbook/index.html)
 11. [ML Book for math](https://mml-book.github.io/)
 12. [https://udlbook.github.io/udlbook](https://udlbook.github.io/udlbook)
+13. [https://www.iclimbtrees.com/courses/696eb57970916a1511d5ee39](https://www.iclimbtrees.com/courses/696eb57970916a1511d5ee39)
+
 ## Vercel-app
 1. [System-design](https://designed-to-scale.vercel.app/)
 
