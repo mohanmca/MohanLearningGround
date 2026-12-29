@@ -9,7 +9,8 @@
 8. [Transformer Explainer](https://poloclub.github.io/transformer-explainer/)
 9. [LLM Handbook](https://www.sabbytech.com/llm/context-engineering/index.html#top)
 10. [Bottom-up LLM handbook](https://www.sabbytech.com/llm/handbook/index.html)
-
+11. [ML Book for math](https://mml-book.github.io/)
+12. [https://udlbook.github.io/udlbook](https://udlbook.github.io/udlbook)
 ## Vercel-app
 1. [System-design](https://designed-to-scale.vercel.app/)
 
